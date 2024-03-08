@@ -1,0 +1,1 @@
+This could be used in forms we could just have a data structure with mandatory and when all required fields are filled out it could bing up the next button dialoge using some sort of transition 
